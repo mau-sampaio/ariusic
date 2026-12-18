@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Enviar música | Ariusic</title>
+<meta name="description" content="Envie os dados do seu lançamento e o arquivo de cada música em um só lugar.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://ariusic.com/br/enviar-musica/">
+<link rel="icon" type="image/png" href="../../assets/img/favicon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../../assets/css/style.css?v=3">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-1FK3DPS2Q2"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+
+  gtag('config', 'G-1FK3DPS2Q2');
+</script>
+</head>
+<body id="top-body">
+<header class="site-header" id="header">
+  <div class="container header-inner">
+    <a href="../index.html#top" class="brand">
+      <img src="../../assets/img/logo.png" alt="Ariusic" class="brand-logo">
+    </a>
+
+    <nav class="nav" id="nav">
+      <a href="../index.html">Início</a>
+      <a href="../distribuicao/">Distribuição</a>
+      <a href="../marketing/">Marketing</a>
+      <a href="../planos/">Planos</a>
+      <a href="../sobre/">Sobre Nós</a>
+      <div class="nav-social">
+        <a href="https://www.instagram.com/ariusic.oficial/" target="_blank" rel="noopener" aria-label="Instagram da Ariusic">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@ariusic" target="_blank" rel="noopener" aria-label="TikTok da Ariusic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 1.7 1.4 3.1 3.1 3.6v2.6c-1.2 0-2.3-.4-3.1-1v6.6c0 3.1-2.5 5.7-5.7 5.7S5.1 17.8 5.1 14.7s2.5-5.7 5.7-5.7c.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.2-.9-.2-1.7 0-3 1.4-3 3.1s1.4 3.1 3 3.1 3.2-1.3 3.2-3.4V3h2.5Z"/></svg>
+        </a>
+      </div>
+    </nav>
+
+    <div class="header-actions">
+      <div class="header-social">
+        <a href="https://www.instagram.com/ariusic.oficial/" target="_blank" rel="noopener" aria-label="Instagram da Ariusic">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@ariusic" target="_blank" rel="noopener" aria-label="TikTok da Ariusic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 1.7 1.4 3.1 3.1 3.6v2.6c-1.2 0-2.3-.4-3.1-1v6.6c0 3.1-2.5 5.7-5.7 5.7S5.1 17.8 5.1 14.7s2.5-5.7 5.7-5.7c.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.2-.9-.2-1.7 0-3 1.4-3 3.1s1.4 3.1 3 3.1 3.2-1.3 3.2-3.4V3h2.5Z"/></svg>
+        </a>
+      </div>
+      <a href="https://wa.me/5511927337251?text=Ol%C3%A1!%20Vim%20pelo%20site%20da%20Ariusic%20e%20gostaria%20de%20mais%20informa%C3%A7%C3%B5es." class="btn btn--primary btn--sm" target="_blank" rel="noopener">Começar Agora</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Abrir menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <nav class="breadcrumb container" aria-label="Breadcrumb">
+    <a href="../index.html">Início</a><span>/</span><span aria-current="page">Enviar música</span>
+  </nav>
+
+  <section class="section" style="padding-top:20px">
+    <div class="container">
+
+      <div class="send-head">
+        <p class="eyebrow">Área de envio</p>
+        <h1>Envie suas músicas <span class="text-gradient">em um só lugar</span></h1>
+        <p>Informe os dados do lançamento e anexe cada música com o seu nome.</p>
+      </div>
+
+      <div class="send-layout">
+        <form class="send-form" id="sendForm" novalidate data-api="https://ariusic.agenciawule.com.br/api.php">
+          <input type="text" name="site" id="hp" class="hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+
+          <!-- 1. DADOS -->
+          <section class="send-card">
+            <div class="send-card-head"><span class="step-badge">1</span><div><h2>Seus dados</h2><p>Para falarmos com você sobre o lançamento.</p></div></div>
+            <div class="field-row">
+              <div class="field"><label for="artistName">Nome artístico</label><input type="text" id="artistName" required placeholder="Como você aparece nas plataformas" autocomplete="nickname"><span class="field-error">Campo obrigatório.</span></div>
+              <div class="field"><label for="fullName">Nome completo</label><input type="text" id="fullName" required placeholder="Nome e sobrenome" autocomplete="name"><span class="field-error">Campo obrigatório.</span></div>
+            </div>
+            <div class="field"><label for="email">E-mail</label><input type="email" id="email" required placeholder="voce@email.com" autocomplete="email"><span class="field-error">Informe um e-mail válido.</span></div>
+          </section>
+
+          <!-- 2. LANCAMENTO -->
+          <section class="send-card">
+            <div class="send-card-head"><span class="step-badge">2</span><div><h2>Seu lançamento</h2><p>Escolha o formato e preencha as informações gerais.</p></div></div>
+
+            <div class="field">
+              <span class="field-label">Tipo de lançamento</span>
+              <div class="seg" role="radiogroup" aria-label="Tipo de lançamento">
+                <input type="radio" name="tipo" id="t-single" value="single" checked><label for="t-single"><b>Single</b></label>
+                <input type="radio" name="tipo" id="t-album" value="album"><label for="t-album"><b>Álbum</b></label>
+              </div>
+            </div>
+
+            <div class="field" id="countField" style="display:none"><label for="songCount">Quantas músicas contém o álbum?</label><select id="songCount"><option value="" selected disabled>Selecione</option></select><span class="field-error">Escolha a quantidade de músicas.</span></div>
+
+            <div class="field-stack" id="titleStack">
+              <div class="field" id="titleField"><label for="releaseTitle">Título do álbum</label><input type="text" id="releaseTitle" placeholder="Nome do álbum"><span class="field-error">Campo obrigatório.</span></div>
+            </div>
+
+            <div class="field-stack">
+              <div class="field">
+                <span class="field-label">Capa do Álbum</span>
+                <div class="seg" role="radiogroup" aria-label="Capa do Álbum">
+                  <input type="radio" name="capa" id="c-tenho" value="tenho" checked><label for="c-tenho"><b>Já tenho a capa</b></label>
+                  <input type="radio" name="capa" id="c-criar" value="criar"><label for="c-criar"><b>Não tenho, criem para mim</b></label>
+                </div>
+              </div>
+
+              <div class="field" id="coverOwn">
+                <div class="cover-row">
+                  <label class="cover-drop" id="coverDrop">
+                    <input type="file" accept="image/png,image/jpeg">
+                    <img alt="Prévia da capa">
+                    <span class="cover-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg>Clique ou arraste a capa</span>
+                  </label>
+                  <p class="field-hint">JPG ou PNG. Formato ideal 1x1. Sem textos de divulgação, preços ou redes sociais na imagem.</p>
+                </div>
+                <span class="field-error">Envie a imagem da capa.</span>
+              </div>
+
+              <div class="field-stack" id="coverNew" style="display:none">
+                <div class="field"><label for="coverBrief">Descreva o que você quer na capa</label><textarea id="coverBrief" placeholder="Ex.: cores, cenário, estilo e o que não pode faltar."></textarea><span class="field-error">Descreva a capa que você quer.</span></div>
+                <div class="field"><label class="check" for="wantPhoto"><input type="checkbox" id="wantPhoto"> Quero a minha foto na capa</label></div>
+                <div class="field" id="photoField" style="display:none">
+                  <span class="field-label">Sua foto</span>
+                  <div class="cover-row">
+                  <label class="cover-drop" id="photoDrop">
+                    <input type="file" accept="image/png,image/jpeg">
+                    <img alt="Prévia da sua foto">
+                    <span class="cover-empty"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><circle cx="9" cy="9" r="1.8"/><path d="M21 16l-5-5-9 9"/></svg>Clique ou arraste a sua foto</span>
+                  </label>
+                    <p class="field-hint">JPG ou PNG. Use uma foto nítida e bem iluminada.</p>
+                  </div>
+                  <span class="field-error">Envie a sua foto.</span>
+                </div>
+              </div>
+            </div>
+          </section>
+
+          <!-- 3. MUSICAS -->
+          <section class="send-card">
+            <div class="send-card-head"><span class="step-badge">3</span><div><h2>Músicas</h2><p>Para cada música, informe o nome e anexe o arquivo dela.</p></div></div>
+            <div class="tracks" id="tracks"></div>
+            <button type="button" class="add-track" id="addTrack"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg> Adicionar música</button>
+            <p class="tracks-hint" id="tracksHint"></p>
+          </section>
+
+          <div class="send-progress" id="sendProgress" hidden aria-live="polite">
+            <div class="sum-bar"><i></i></div>
+            <p></p>
+          </div>
+          <p class="send-error" id="sendError" role="alert" hidden></p>
+
+          <p class="send-consent">Ao enviar, você concorda com a nossa <a href="../politica-de-privacidade/" target="_blank">Política de Privacidade</a>.</p>
+
+          <div class="send-submit send-submit--main">
+            <button type="submit" class="btn btn--primary btn--lg">Enviar arquivos</button>
+          </div>
+        </form>
+
+        <aside class="send-summary" aria-label="Resumo do lançamento">
+          <h3>Resumo do lançamento</h3>
+          <p class="sum-sub">Atualiza conforme você preenche.</p>
+          <dl class="sum-meta">
+            <div><dt>Tipo</dt><dd id="sumType">Single</dd></div>
+            <div><dt>Título</dt><dd id="sumTitle">—</dd></div>
+            <div><dt>Músicas</dt><dd id="sumCount">1 música</dd></div>
+            <div><dt>Capa</dt><dd id="sumCover">Pendente</dd></div>
+          </dl>
+          <div class="sum-progress" aria-live="polite">
+            <div class="sum-progress-top"><span>Músicas completas</span><b id="sumDone">0 de 1</b></div>
+            <div class="sum-bar"><i id="sumBar"></i></div>
+          </div>
+          <ul class="sum-list" id="sumList"></ul>
+        </aside>
+      </div>
+
+      <!-- Resultado (demonstração) -->
+      <div class="send-done" id="sendDone">
+        <section class="send-card">
+          <div class="send-card-head"><span class="step-badge">✓</span><div><h2>Envio recebido!</h2><p><span id="doneTitle"></span> · <span id="doneArtist"></span></p></div></div>
+          <p class="field-hint" id="doneText" style="font-size:.95rem;margin-bottom:10px"></p>
+          <table class="pair-table">
+            <thead><tr><th>Nº</th><th>Música</th><th>Arquivo</th></tr></thead>
+            <tbody id="pairBody"></tbody>
+          </table>
+          <p class="done-cover" id="doneCover"></p>
+        </section>
+      </div>
+
+    </div>
+  </section>
+</main>
+
+<template id="trackTpl">
+  <article class="track">
+    <div class="track-num">1</div>
+    <div class="track-body">
+      <div class="field">
+        <label class="t-name-label" for="tn1">Nome da música</label>
+        <input type="text" class="t-name" placeholder="Ex.: Amanhecer" autocomplete="off">
+        <span class="field-error">Dê um nome para esta música.</span>
+      </div>
+      <div class="field">
+        <span class="field-label">Arquivo de áudio</span>
+        <label class="file-drop">
+          <input type="file" accept=".wav,.mp3,.flac,audio/*">
+          <span class="fd-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V6l11-2v12"/><circle cx="6.5" cy="18" r="2.5"/><circle cx="17.5" cy="16" r="2.5"/></svg></span>
+          <span class="fd-text"><b>Arraste o arquivo ou clique para escolher</b><span>WAV (recomendado), MP3 ou FLAC</span></span>
+          <button type="button" class="icon-btn icon-btn--danger file-clear" aria-label="Remover arquivo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+        </label>
+        <span class="field-error">Anexe o arquivo desta música.</span>
+      </div>
+      <div class="field-row">
+        <div class="field"><label>Participações (feat.) <span class="opt">· opcional</span></label><input type="text" class="t-feat" placeholder="Nome do artista convidado"></div>
+        <div class="field"><label>Compositores <span class="opt">· opcional</span></label><input type="text" class="t-comp" placeholder="Quem escreveu a música"></div>
+      </div>
+      <div class="track-opts">
+        <label class="check"><input type="checkbox" class="t-explicit"> Contém letra explícita</label>
+      </div>
+    </div>
+    <div class="track-actions">
+      <button type="button" class="icon-btn js-up" aria-label="Mover música para cima"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 14l6-6 6 6"/></svg></button>
+      <button type="button" class="icon-btn js-down" aria-label="Mover música para baixo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 10l6 6 6-6"/></svg></button>
+      <button type="button" class="icon-btn icon-btn--danger js-remove" aria-label="Remover música"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7h16M10 11v6M14 11v6M6 7l1 12a2 2 0 0 0 2 2h6a2 2 0 0 0 2-2l1-12M9 7V4h6v3"/></svg></button>
+    </div>
+  </article>
+</template>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <div class="footer-brand">
+      <a href="../index.html#top" class="brand">
+        <img src="../../assets/img/logo.png" alt="Ariusic" class="brand-logo">
+      </a>
+      <p>Distribuição musical e marketing para artistas independentes no Brasil e no mundo.</p>
+      <div class="footer-social">
+        <a href="https://www.instagram.com/ariusic.oficial/" target="_blank" rel="noopener" aria-label="Instagram da Ariusic">
+          <svg viewBox="0 0 24 24" fill="none"><rect x="3" y="3" width="18" height="18" rx="5" stroke="currentColor" stroke-width="1.6"/><circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.6"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>
+        </a>
+        <a href="https://www.tiktok.com/@ariusic" target="_blank" rel="noopener" aria-label="TikTok da Ariusic">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.5 3c.3 1.7 1.4 3.1 3.1 3.6v2.6c-1.2 0-2.3-.4-3.1-1v6.6c0 3.1-2.5 5.7-5.7 5.7S5.1 17.8 5.1 14.7s2.5-5.7 5.7-5.7c.3 0 .6 0 .9.1v2.7c-.3-.1-.6-.2-.9-.2-1.7 0-3 1.4-3 3.1s1.4 3.1 3 3.1 3.2-1.3 3.2-3.4V3h2.5Z"/></svg>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-col">
+      <h3>Produtos</h3>
+      <a href="../distribuicao/">Distribuição</a>
+      <a href="../marketing/">Marketing</a>
+      <a href="../planos/">Planos</a>
+    </div>
+
+    <div class="footer-col">
+      <h3>Empresa</h3>
+      <a href="../sobre/">Sobre nós</a>
+      <a href="../index.html#contacto">Contato</a>
+      <a href="../politica-de-privacidade/">Política de Privacidade</a>
+    </div>
+
+    <div class="footer-col footer-newsletter">
+      <h3>Newsletter</h3>
+      <p>Notas curtas sobre distribuição, marketing e o crescimento da sua carreira.</p>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Seu email" required aria-label="Seu email">
+        <button type="submit" class="btn btn--primary btn--sm">Assinar</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="container footer-bottom">
+    <p>&copy; <span id="year"></span> Ariusic. Todos os direitos reservados.</p>
+    <div class="footer-utility">
+      <a href="../mapa-do-site/">Mapa do site</a>
+      <div class="footer-lang">
+        <a href="../../sobre/">🇵🇹 Versão PT</a>
+        <span>·</span>
+        <a href="../sobre/">🇧🇷 Versão BR</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="../../assets/js/script.js"></script>
+<script src="../../assets/js/enviar.js?v=3"></script>
+</body>
+</html>
