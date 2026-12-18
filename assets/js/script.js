@@ -11,6 +11,19 @@ document.addEventListener('click', (e) => {
   });
 }, true);
 
+// Formulários de contato (só nas páginas do Brasil)
+(() => {
+  const me = document.currentScript;
+  if (!me || document.documentElement.lang !== 'pt-BR') return;
+  const css = document.createElement('link');
+  css.rel = 'stylesheet';
+  css.href = new URL('../css/contato.css', me.src).href;
+  const js = document.createElement('script');
+  js.src = new URL('contato.js', me.src).href;
+  document.head.appendChild(css);
+  document.body.appendChild(js);
+})();
+
 // Mobile nav toggle
 const navToggle = document.getElementById('navToggle');
 const nav = document.getElementById('nav');

@@ -302,6 +302,44 @@
     </div>
   </section>
 
+  <!-- FALE CONOSCO -->
+  <section class="section section--alt" id="fale-conosco">
+    <div class="container">
+      <div class="ct-head">
+        <h2>Fale conosco</h2>
+        <p>Escreva a sua dúvida que a nossa equipe responde por e-mail.</p>
+      </div>
+      <form class="ct-form ct-card" id="contatoForm" method="post">
+        <div class="field-row">
+          <div class="field">
+            <label for="ctNome">Nome</label>
+            <input type="text" id="ctNome" name="nome" autocomplete="name" maxlength="100" required>
+          </div>
+          <div class="field">
+            <label for="ctEmail">E-mail</label>
+            <input type="email" id="ctEmail" name="email" autocomplete="email" maxlength="190" placeholder="voce@email.com" required>
+          </div>
+        </div>
+        <div class="field">
+          <label for="ctAssunto">Assunto</label>
+          <input type="text" id="ctAssunto" name="assunto" maxlength="120" required>
+        </div>
+        <div class="field">
+          <label for="ctMensagem">Mensagem</label>
+          <textarea id="ctMensagem" name="mensagem" maxlength="3000" required></textarea>
+        </div>
+        <input type="text" name="site" class="ct-trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="ct-error" role="alert" hidden></p>
+        <button type="submit" class="btn btn--primary ct-submit" disabled>Enviar mensagem</button>
+        <p class="ct-consent">Ao enviar, você concorda com a nossa <a href="politica-de-privacidade/">Política de Privacidade</a>.</p>
+      </form>
+      <div class="ct-card ct-done" id="contatoDone" role="status" hidden>
+        <h3>Recebemos sua mensagem</h3>
+        <p>A nossa equipe responde no e-mail que você informou.</p>
+      </div>
+    </div>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -331,8 +369,8 @@
     <div class="footer-col">
       <h3>Empresa</h3>
       <a href="sobre/">Sobre nós</a>
-      <a href="#contato">Contato</a>
-      <a href="#">Política de Privacidade</a>
+      <a href="#fale-conosco">Contato</a>
+      <a href="politica-de-privacidade/">Política de Privacidade</a>
     </div>
 
     <div class="footer-col footer-newsletter">
